@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Table Tasks</title>
+
+<style>
+
+/* 1. Table with Borders */
+.table1, .table1 th, .table1 td{
+    border:2px solid black;
+}
+
+/* 2. Border Collapse */
+.table2{
+    border-collapse:collapse;
+}
+.table2, .table2 th, .table2 td{
+    border:2px solid black;
+}
+
+/* 3. Zebra Striping */
+.table3{
+    border-collapse:collapse;
+}
+.table3 th, .table3 td{
+    border:1px solid black;
+    padding:10px;
+}
+.table3 tr:nth-child(even){
+    background-color:lightgray;
+}
+
+/* 4. Row Hover */
+.table4{
+    border-collapse:collapse;
+}
+.table4 th, .table4 td{
+    border:1px solid black;
+    padding:10px;
+}
+.table4 tr:hover{
+    background-color:lightblue;
+}
+
+/* 5. Center Align Content */
+.table5{
+    border-collapse:collapse;
+}
+.table5 th, .table5 td{
+    border:1px solid black;
+    text-align:center;
+    padding:10px;
+}
+
+/* 6. Responsive Table */
+.responsive{
+    overflow-x:auto;
+}
+
+/* 7. Cell Padding */
+.table7{
+    border-collapse:collapse;
+}
+.table7 th, .table7 td{
+    border:1px solid black;
+    padding:20px;
+}
+
+/* 8. Header Background */
+.table8{
+    border-collapse:collapse;
+}
+.table8 th{
+    background-color:navy;
+    color:white;
+}
+.table8 th, .table8 td{
+    border:1px solid black;
+    padding:10px;
+}
+
+/* 9. Fixed Column Width */
+.table9{
+    border-collapse:collapse;
+    table-layout:fixed;
+    width:400px;
+}
+.table9 th, .table9 td{
+    border:1px solid black;
+    width:200px;
+    padding:10px;
+}
+
+/* 10. Rounded Corners */
+.table10{
+    border-collapse:separate;
+    border-spacing:0;
+    border:2px solid black;
+    border-radius:15px;
+    overflow:hidden;
+}
+.table10 th, .table10 td{
+    padding:10px;
+    border:1px solid black;
+}
+
+</style>
+</head>
+
+<body>
+
+<h2>1. Table with Borders on All Cells</h2>
+<table class="table1">
+<tr>
+<th>Name</th>
+<th>Age</th>
+</tr>
+<tr>
+<td>Renuga</td>
+<td>22</td>
+</tr>
+</table>
+
+<h2>2. Border Collapse</h2>
+<table class="table2">
+<tr>
+<th>Roll No:</th>
+<th>Name</th>
+</tr>
+<tr>
+<td>44</td>
+<td>Najla</td>
+</tr>
+</table>
+
+<h2>3. Zebra Striping</h2>
+<table class="table3">
+<tr>
+<th>Name</th>
+<th>Course</th>
+</tr>
+<tr>
+<td>Renu</td>
+<td>AI&DS</td>
+</tr>
+<tr>
+<td>Nivi</td>
+<td>IT</td>
+</tr>
+<tr>
+<td>Tannya</td>
+<td>MBA</td>
+</tr>
+</table>
+
+<h2>4. Highlight Row on Hover</h2>
+<table class="table4">
+<tr>
+<th>Name</th>
+<th>City</th>
+</tr>
+<tr>
+<td>Renu</td>
+<td>Pondicherry</td>
+</tr>
+<tr>
+<td>Divya</td>
+<td>Chennai</td>
+</tr>
+</table>
+
+<h2>5. Center Align Table Content</h2>
+<table class="table5">
+<tr>
+<th>English</th>
+<th>Tamil</th>
+</tr>
+<tr>
+<td>93</td>
+<td>90</td>
+</tr>
+</table>
+
+<h2>6. Responsive Table</h2>
+<div class="responsive">
+<table border="1">
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Email</th>
+<th>Phone</th>
+<th>Address</th>
+</tr>
+<tr>
+<td>1</td>
+<td>Renuga</td>
+<td>renu@gmail.com</td>
+<td>8148638866</td>
+<td>pondy</td>
+</tr>
+</table>
+</div>
+
+<h2>7. Padding Inside Table Cells</h2>
+<table class="table7">
+<tr>
+<th>Breakfast</th>
+<th>Lunch</th>
+</tr>
+<tr>
+<td>Pongal</td>
+<td>Meals</td>
+</tr>
+</table>
+
+<h2>8. Header with Different Background</h2>
+<table class="table8">
+<tr>
+<th>Name</th>
+<th>Department</th>
+</tr>
+<tr>
+<td>Arun</td>
+<td>IT</td>
+</tr>
+</table>
+
+<h2>9. Fixed Column Width</h2>
+<table class="table9">
+<tr>
+<th>Name</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>Renugaa</td>
+<td>Developer</td>
+</tr>
+</table>
+
+<h2>10. Table with Rounded Corners</h2>
+<table class="table10">
+<tr>
+<th>Name</th>
+<th>Salary</th>
+</tr>
+<tr>
+<td>Renuu</td>
+<td>50000</td>
+</tr>
+</table>
+
+</body>
+</html>
